@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حسين سلام دعير - النتائج</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 0;
+    animation: bgAnim 20s infinite alternate;
+}
+
+@keyframes bgAnim {
+    0% {background: linear-gradient(135deg, #ffecd2, #fcb69f);}
+    25% {background: linear-gradient(135deg, #a8edea, #fed6e3);}
+    50% {background: linear-gradient(135deg, #fddb92, #d1fdff);}
+    75% {background: linear-gradient(135deg, #cfd9df, #e2ebf0);}
+    100% {background: linear-gradient(135deg, #ffecd2, #fcb69f);}
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+    0% {opacity: 0; transform: translateY(-50px);}
+    100% {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 3em;
+    color: #333;
+    text-shadow: 2px 2px #aaa;
+    animation: titleAnim 3s ease infinite alternate;
+}
+
+@keyframes titleAnim {
+    0% {color: #333;}
+    50% {color: #ff6b81;}
+    100% {color: #333;}
+}
+
+.list-container {
+    margin-bottom: 50px;
+}
+
+.list-container ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.list-container li {
+    background: #ff6b81;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: default;
+    animation: listAnim 2s ease infinite alternate;
+}
+
+@keyframes listAnim {
+    0% {transform: scale(1);}
+    50% {transform: scale(1.05);}
+    100% {transform: scale(1);}
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 50px;
+}
+
+th, td {
+    padding: 15px 20px;
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    transition: all 0.3s ease;
+}
+
+th {
+    background: linear-gradient(90deg, #ff6b81, #fcb69f);
+    color: #fff;
+    font-size: 1.2em;
+}
+
+td {
+    font-size: 1em;
+    color: #555;
+}
+
+tr:hover td {
+    background: rgba(255,107,129,0.1);
+    transform: scale(1.05);
+}
+
+.grade-excellent { color: #27ae60; font-weight: bold; }
+.grade-verygood { color: #2980b9; font-weight: bold; }
+.grade-good { color: #f39c12; font-weight: bold; }
+.grade-average { color: #8e44ad; font-weight: bold; }
+.grade-pass { color: #d35400; font-weight: bold; }
+.grade-fail { color: #c0392b; font-weight: bold; }
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.9em;
+    color: #777;
+    animation: footerAnim 3s ease infinite alternate;
+}
+
+@keyframes footerAnim {
+    0% {color: #777;}
+    50% {color: #ff6b81;}
+    100% {color: #777;}
+}
+
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.15;
+    animation: floatAnim 5s ease-in-out infinite alternate;
+}
+
+@keyframes floatAnim {
+    0% {transform: translateY(0);}
+    100% {transform: translateY(-150px);}
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>تفاصيل الطالب : حسين سلام دعير</h1>
+
+    <div class="list-container">
+        <ul>
+            <li>البرمجة المرئية</li>
+            <li>التحليل العددي</li>
+            <li>اللغة العربية</li>
+            <li>البرمجة المتقدمة</li>
+            <li>اللغة الانجليزية</li>
+            <li>محاسبة التكاليف</li>
+            <li>قواعد البيانات</li>
+        </ul>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>المادة</th>
+                    <th>التقدير</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>البرمجة المرئية</td><td class="grade-excellent">امتياز</td></tr>
+                <tr><td>التحليل العددي</td><td class="grade-excellent">امتياز</td></tr>
+                <tr><td>اللغة العربية</td><td class="grade-excellent">امتياز</td></tr>
+                <tr><td>البرمجة المتقدمة</td><td class="grade-verygood">جيد جداً</td></tr>
+                <tr><td>اللغة الانجليزية</td><td class="grade-verygood">جيد جداً</td></tr>
+                <tr><td>محاسبة التكاليف</td><td class="grade-good">جيد</td></tr>
+                <tr><td>قواعد البيانات</td><td class="grade-excellent">امتياز</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <footer>جميع الحقوق محفوظة عند عم البشرية  مجتبى</footer>
+</div>
+
+<script>
+for(let i=0;i<100;i++){
+    let div=document.createElement('div');
+    div.className='shape';
+    div.style.width=div.style.height=Math.random()*100+'px';
+    div.style.top=Math.random()*window.innerHeight+'px';
+    div.style.left=Math.random()*window.innerWidth+'px';
+    div.style.background=`rgba(${Math.random()*255},${Math.random()*255},${Math.random()*255},0.2)`;
+    div.style.animationDuration=(3+Math.random()*5)+'s';
+    document.body.appendChild(div);
+}
+
+for(let j=0;j<50;j++){
+    let tempDiv=document.createElement('div');
+    tempDiv.style.display='none';
+    document.body.appendChild(tempDiv);
+}
+
+</script>
+</body>
+</html>
